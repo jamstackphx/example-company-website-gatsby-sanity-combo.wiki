@@ -100,7 +100,7 @@ _Try out watch mode for Gatsby_
 
 If you look at the file called `gatsby-config.js`, you'll see the following entry in the plugins section:
 
-    `{
+>    {
       resolve: 'gatsby-source-sanity',
       options: {
         projectId,
@@ -111,16 +111,20 @@ If you look at the file called `gatsby-config.js`, you'll see the following entr
         watchMode: true,
         overlayDrafts: true
       }
-    }`
+    }
+
+
 
 We have enabled `watchMode`, which means that Gatsby injects content changes on the fly, without you having to reload the development server, or refresh the browser. Few other source plugins do this. What's even cooler, is that other people can sit in the same studio, and edit content, and that too is instantly reflected on the frontend development server. The plugin only get access to published changes by default, but try editing something (maybe add an image to the first blog post), push **Publish** and see if it updates in the frontend.
 
+
 ![Demonstrating wath mode in the gatsby source sanity plugin](https://cdn.sanity.io/images/3do82whm/production/fab24a742319a8e2395202d433e386593d8bedd4-1338x1022.gif?w=1000)
+
 
 **Add token to see _all_ changes**
 ------------------------------
 
-_In the plugin, you maybe noticed `token: process.env.SANITY_TOKEN` and `overlayDrafts: true`. With a `token` with read privileges you give Gatsby access to unpublished documents, such as drafts. When `overlayDrafts` is set to `true`, Gatsby will use the draft version of a document if it has access to it. You'll need to save a read token in a file called `.env` in the web folder to enable this:_
+In the plugin, you maybe noticed `token: process.env.SANITY_TOKEN` and `overlayDrafts: true`. With a `token` with read privileges you give Gatsby access to unpublished documents, such as drafts. When `overlayDrafts` is set to `true`, Gatsby will use the draft version of a document if it has access to it. You'll need to save a read token in a file called `.env` in the web folder to enable this:
 
 > ~/example-company-website-gatsby-sanity-combo/web
 
@@ -144,9 +148,9 @@ _*To load the token into Gatsby, you'll need to restart the local development se
 ## Get your Gatsby site on the web with Netlify
 --------------------------------------------
 
-Maybe you want to tweak the frontend a bit, change the CSS, or make some adjustments. At some point you want to share it with the world though. We recommend that you put your project on GitHub. If you forked it, commit and push your changes. If you cloned it from us, [follow these instructions](https://kbroman.org/github_tutorial/pages/init.html) on how to get a local git repo on GitHub.
+Maybe you want to tweak the frontend a bit, change the CSS, or make some adjustments. At some point, you want to share it with the world though. We recommend that you put your project on GitHub. If you forked it, commit and push your changes. If you cloned it from us, [follow these instructions](https://kbroman.org/github_tutorial/pages/init.html) on how to get a local git repo on GitHub.
 
-When it's on GitHub, head over to Netlify and sign up or log in. If you choose **New site** from Git and find the repository you just updated, everything is set up and ready, thanks to the `netlify.toml` file in the project. Likewise, if you prefer [Zeit’s now](https://zeit.co/now) (or want to use both for ultimate redundancy), you can run `npm run now-deploy` in the root folder of the project.
+When it's on GitHub, head over to [Netlify](https://netlify.com) and sign up or log in. If you choose **New site** from Git and find the repository you just updated, everything is set up and ready, thanks to the `netlify.toml` file in the project. Likewise, if you prefer [Zeit’s now](https://zeit.co/now) (or want to use both for ultimate redundancy), you can run `npm run now-deploy` in the root folder of the project.
 
 ![Setting up the Sanity.io powered Gatsby.js website on Netlify](https://cdn.sanity.io/images/3do82whm/production/0f5e131d88b8eb024e83ab25366e13d4fa2b5d5f-2380x2220.png?w=1000)
 
