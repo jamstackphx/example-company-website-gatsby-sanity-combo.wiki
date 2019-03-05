@@ -1,8 +1,4 @@
-# Welcome to the example-company-website-gatsby-sanity-combo wiki! 
-
-### _This is the step-by-step guide that we used from the Sanity.io blog post._
-
-## How to quickly set up a Gatsby.js JAMstack website with a headless CMS 
+## _This is the step-by-step guide that we used from the Sanity.io blog post._
 
 ![How to quickly set up a Gatsby.js JAMstack website with a headless CMS](https://cdn.sanity.io/images/3do82whm/production/6b5621160768a7977a94dae297b30f08bac7c139-1920x1080.jpg?w=1500)
 
@@ -25,66 +21,76 @@ We feel safe that you can take our company website example, and make it your own
 
 ***
 
-## Clone or fork the repository on Github
---------------------------------------
-***
+
+## 1. Clone or fork the repository on Github
+
 
 Go to the [example repository on GitHub](https://github.com/sanity-io/example-company-website-gatsby-sanity-combo) and clone, or fork it from there. You can also run this in your terminal in the folder you keep your web-projects (replace the URL with your own if you forked the project):
 
-> *$*`git clone https://github.com/sanity-io/example-company-website-gatsby-sanity-combo.git`
+> $ **`git clone https://github.com/sanity-io/example-company-website-gatsby-sanity-combo.git`**
 
 
-> *$*`cd example-company-website-gatsby-sanity-combo`
-
-
-
-## Install the Sanity CLI
+> $ **`cd example-company-website-gatsby-sanity-combo`**
 ----------------------
+
+
+## 2. Install the Sanity CLI
+
 
 It's convenient to have the Sanity CLI when working with projects like this, and it doesn't take long to install. Run the following npm command in the command line:
 
-> *$*`npm install --global @sanity/cli`
-
-
-## Install dependencies
+> $ **`npm install --global @sanity/cli`**
 --------------------
 
 
-This example use [node package manager](https://npmjs.com) (`npm`) for dependencies, you can also use yarn if you prefer that:
-
-> `~/example-company-website-gatsby-sanity-combo`
+## 3. Install dependencies
 
 
-> *$*`npm install`
+
+This example use [node package manager](https://npmjs.com) (`npm`) for dependencies, you can also use yarn if you prefer that.
 
 
-## Set up Sanity.io as a headless CMS
+Folder:
+> _~/example-company-website-gatsby-sanity-combo_
+
+
+> $ **`npm install`**
 ----------------------------------
 
-> `~/example-company-website-gatsby-sanity-combo`
+
+## 4. Set up Sanity.io as a headless CMS
 
 
-> *$*`npm run init`
+> _~/example-company-website-gatsby-sanity-combo_
 
-Run this command after the install script is finished. Follow the CLI’s instructions to create a Sanity.io project for the website. We recommend setting the dataset to **public** (_you can change it to private afterward if you prefer_). A **dataset** is where all you store all your content, kind of like a database. You can have more than one dataset. For example if you want a content test bed for development.
 
-The `npm run init` command also deploys a GraphQL API for your Sanity project (Sanity supports both [GROQ](https://www.sanity.io/docs/reference/groq) and GraphQL). The Gatsby source plugin for Sanity uses the GraphQL schema definition to prevent types and fields missing from Gatsby’s templating API. As far as we know, this is the only plugin that helps you with that – it's pretty practical!
+> $ **`npm run init`**
 
-## Start the local development server
++ _Run this command after the install script is finished_
+
+
++ Follow the CLI’s instructions to create a Sanity.io project for the website. { We recommend setting the dataset to **public** (_you can change it to private afterward if you prefer_). A **dataset** is where all you store all your content, kind of like a database. You can have more than one dataset. For example if you want a content test bed for development.}
+
+
++ The `npm run init` command also deploys a GraphQL API for your Sanity project (Sanity supports both [GROQ](https://www.sanity.io/docs/reference/groq) and GraphQL). The Gatsby source plugin for Sanity uses the GraphQL schema definition to prevent types and fields missing from Gatsby’s templating API. As far as we know, this is the only plugin that helps you with that – it's pretty practical!
 ----------------------------------
 
-_In your project folder you have two folders: `studio` and `web`._
 
-+ The `studio` folder is where you'll find the configuration files for the Sanity Studio, which is an open source editor for your content, built with JavaScript and React. It connects to the hosted API and is real-time, like you have in Google Docs. You can host the Studio anywhere you can host an HTML-file. In the `studio/schema` folder you'll find the configuration files for all the types and fields. You can tweak and change these later if you want to, but we'll let them be for now.
+## 5. Start the local development server
+ 
 
-+ The `web` folder holds a Gatsby website, with everything you need set up to render the content managed with Sanity. If you're new to Gatsby, we recommend their [comprehensive documentation](https://www.gatsbyjs.org/docs/) to learn the basic ideas.
+In your project folder you have two folders: **`studio`** and **`web`**.
+
++ The **`studio`** folder is where you'll find the configuration files for the Sanity Studio, which is an open source editor for your content, built with JavaScript and React. It connects to the hosted API and is real-time, like you have in Google Docs. You can host the Studio anywhere you can host an HTML-file. In the `studio/schema` folder you'll find the configuration files for all the types and fields. You can tweak and change these later if you want to, but we'll let them be for now.
+
++ The **`web`** folder holds a Gatsby website, with everything you need set up to render the content managed with Sanity. If you're new to Gatsby, we recommend their [comprehensive documentation](https://www.gatsbyjs.org/docs/) to learn the basic ideas.
 
 _You can start both development servers for the Studio and the Gatsby frontend with a single command:_
 
-> `~/example-company-website-gatsby-sanity-combo`
+> _~/example-company-website-gatsby-sanity-combo_
 
 
-> *$*`npm start`
+> $ **`npm start`**
 
 
 The studio runs on [localhost:3333](http://localhost:3333), and the website on [localhost:8000](http://localhost:8000). If you open the website you'll be met with an error message. That's because it needs some content to build. So start by opening the studio and log in.
